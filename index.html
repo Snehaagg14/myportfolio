@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneha Aggarwal | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#internship">Internship</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#events">Events</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero Section -->
+<header id="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-content">
+    <h1>Sneha Aggarwal</h1>
+    <h2>B.Tech Computer Science Student | Intern at CRIS</h2>
+    <br>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</header>
+
+<!-- About Me -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="container">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="profileTab">Profile</button>
+      <button class="tab-btn" data-tab="educationTab">Education</button>
+      <button class="tab-btn" data-tab="strengthTab">Strengths</button>
+    </div>
+
+    <div class="tab-content">
+      <div id="profileTab" class="tab-pane active">
+        <p id="about-summary">
+        I am <strong>Sneha Aggarwal</strong>, a passionate B.Tech Computer Science student with hands-on experience in <strong>web development, programming, and database management</strong>. I enjoy solving real-world problems with technology and writing clean, efficient code. I thrive in collaborative environments and continuously strive to learn emerging tools and technologies.
+        </p>
+        <p id="about-more" style="display:none;">
+        I have developed projects such as a <strong>Language Translator Web App, To-Do List Application, and Library Management System</strong>, which enhanced my technical and analytical skills. Beyond academics, I actively participate in tech events like <strong>DevFest 2024</strong> and <strong>Cloud Community Day</strong>, where I gained exposure to the latest industry practices. My goal is to contribute to impactful projects that combine creativity with technical precision.
+        </p>
+        <button id="toggle-about">Read More</button>
+      </div>
+
+      <div id="educationTab" class="tab-pane">
+        <ul>
+          <li><strong>B.Tech (CSE)</strong> – R.D. Engineering College, Ghaziabad</li>
+          <li><strong>Senior Secondary (CBSE)</strong> – Swami Vivekanand Saraswati Vidya Mandir</li>
+          <li><strong>Secondary (CBSE)</strong> – Swami Vivekanand Saraswati Vidya Mandir</li>
+        </ul>
+      </div>
+
+      <div id="strengthTab" class="tab-pane">
+        <ul>
+          <li><strong>Adaptability</strong> – Quick learner, eager to explore new challenges.</li>
+          <li><strong>Teamwork & Communication</strong> – Works effectively in collaborative environments.</li>
+          <li><strong>Curiosity & Problem-Solving</strong> – Focused on practical application of knowledge.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Internship Section -->
+<section id="internship">
+  <h2>Internship Experience</h2>
+  <div class="container">
+    <div class="skills-section">
+  
+    
+      <div class="internship-header">
+        <h3>Software Engineer Intern</h3>
+        <h4>Centre for Railway Information Systems (CRIS)</h4>
+        <p class="internship-date">July 2025 - September 2025</p>
+      </div>
+      
+      <div class="internship-details">
+        <div class="internship-tech">
+          <h5>Technologies Worked With:</h5>
+          <div class="tech-tags">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">JDBC</span>
+            <span class="tech-tag">Spring MVC</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Enterprise Software</span>
+          </div>
+        </div>
+        
+        <div class="internship-responsibilities">
+          <h5>Key Responsibilities & Achievements:</h5>
+          <ul>
+            <li>Developed and maintained applications using Java and Spring MVC framework</li>
+            <li>Worked with PostgreSQL database management and JDBC for data operations</li>
+            <li>Participated in enterprise-level software development processes</li>
+            <li>Completed all assigned tasks with dedication and professional attitude</li>
+            <li>Gained hands-on experience in government IT systems and large-scale applications</li>
+          </ul>
+        </div>
+        
+        <div class="certificate-section">
+          <button class="certificate-btn" onclick="viewCertificate()">
+            
+            View Internship Certificate
+          </button>
+        </div>
+    </div>
+      </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="container">
+    <div class="skills-section">
+      <div class="skills-box">
+        <h3>Technical Skills</h3>
+        <span class="skill tech">Python</span>
+        <span class="skill tech">Java (Basic)</span>
+        <span class="skill tech">HTML</span>
+        <span class="skill tech">CSS</span>
+        <span class="skill tech">JavaScript</span>
+        <span class="skill tech">MySQL (Basic)</span>
+        <span class="skill tech">OOP Concepts</span>
+        <span class="skill tech">Frontend Development</span>
+        <span class="skill tech">Computer Science Fundamentals</span>
+      </div>
+
+      <div class="skills-box">
+        <h3>Computer Science Knowledge</h3>
+        <span class="skill soft">Operating Systems (OS)</span>
+        <span class="skill soft">Computer Networks (CN)</span>
+        <span class="skill soft">Software Engineering (SE)</span>
+        <span class="skill soft">Database Management Systems (DBMS)</span>
+        <span class="skill soft">Web Technologies</span>
+        <span class="skill soft">Data Structures & Algorithms (DSA)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>Academic Projects</h2>
+  <div class="container">
+    <div class="flip-card-container">
+
+      <a href="https://github.com/Snehaagg14/language-translator" target="_blank" class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><h3>Language Translator</h3><p>(HTML, CSS, JS)</p></div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Real-time text translation</li>
+              <li>Enhanced frontend and JS skills</li>
+              <li>User-friendly interface</li>
+            </ul>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://github.com/Snehaagg14/todo-list" target="_blank" class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><h3>To-Do List App</h3><p>(HTML, CSS, JS)</p></div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Dynamic task management with CRUD</li>
+              <li>Progress visualization & local storage</li>
+              <li>Interactive confetti animation</li>
+            </ul>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://github.com/Snehaagg14/library-management" target="_blank" class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><h3>Library Management</h3><p>(Python, MySQL)</p></div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Console-based system for book management</li>
+              <li>Issue/return transactions via MySQL</li>
+              <li>Reliable record keeping</li>
+            </ul>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://cris.org.in" target="_blank" class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><h3>CRIS Internship</h3><p>(HRMS Portal)</p></div>
+          <div class="flip-card-back">
+            <ul>
+              <li>Assisted in deployment and testing</li>
+              <li>Learned enterprise-level software processes</li>
+            </ul>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- Events -->
+<section id="events">
+  <h2>Events & Participation</h2>
+  <div class="container">
+    <div class="events-container">
+      <div class="event-card">
+        <h3>DevFest 2024</h3>
+        <p>Participated in DevFest 2024 organized by GDG New Delhi. Learned new web technologies and networking skills.</p>
+      </div>
+      <div class="event-card">
+        <h3>Cloud Community Day</h3>
+        <p>Attended Cloud Community Day by GDG New Delhi. Engaged in hands-on cloud workshops and sessions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="container">
+    <div class="contact-section">
+      <div class="contact-card">
+        <i class="fas fa-envelope icon"></i>
+        <p><a href="mailto:snehaaggarwal142004@gmail.com">snehaaggarwal142004@gmail.com</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fab fa-linkedin icon"></i>
+        <p><a href="https://www.linkedin.com/in/sneha-aggarwal-944868281" target="_blank">LinkedIn</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fab fa-github icon"></i>
+        <p><a href="https://github.com/Snehaagg14" target="_blank">GitHub</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certificate Modal -->
+<div id="certificateModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeCertificate()">&times;</span>
+    <h3>CRIS Internship Certificate</h3>
+    <div class="certificate-image">
+      <!-- Replace with your actual certificate image -->
+      <div class="certificate-image">
+  <img src="cris-certificate.jpeg" alt="CRIS Internship Certificate" style="max-width: 100%; height: auto;">
+</div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn" onclick="downloadCertificate()">Download Certificate</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+// Certificate functions
+function viewCertificate() {
+  document.getElementById('certificateModal').style.display = 'block';
+}
+
+function closeCertificate() {
+  document.getElementById('certificateModal').style.display = 'none';
+}
+
+function downloadCertificate() {
+  alert('Certificate download functionality would be implemented here. For now, you can right-click and save the image.');
+}
+
+// Close modal when clicking outside
+window.onclick = function(event) {
+  const modal = document.getElementById('certificateModal');
+  if (event.target === modal) {
+    closeCertificate();
+  }
+}
+</script>
+</body>
+</html>
